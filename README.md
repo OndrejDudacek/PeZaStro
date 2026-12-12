@@ -45,7 +45,7 @@ Install dependencies and start the backend:
 
 ```bash
 cd server
-npm install
+npm ci
 npm run dev
 ```
 
@@ -53,7 +53,7 @@ In another terminal, start the frontend:
 
 ```bash
 cd client
-npm install
+npm ci
 npm run dev
 ```
 

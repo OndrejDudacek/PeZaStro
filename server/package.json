@@ -8,7 +8,7 @@
 	"main": "dist/server.js",
 	"scripts": {
 		"build": "tsc ",
-		"start": "node",
+		"start": "node dist/server.js",
 		"dev": "concurrently \"npm:build:watch\" \"npm:serve\"",
 		"build:watch": "tsc --watch",
 		"serve": "nodemon",
